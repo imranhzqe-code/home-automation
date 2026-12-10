@@ -1,0 +1,12 @@
+ping ugreen.local
+ >finding ip address of devices
+
+ssh gepukbayu@ipaddress
+ >connect to host
+
+sudo apt update
+sudo apt upgrade
+ >update to latest
+
+sudo apt install rpi-connect
+rpi-connect sigin
