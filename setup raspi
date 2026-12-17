@@ -1,12 +1,12 @@
 ping ugreen.local
- >finding ip address of devices
+// finding ip address of devices (my device 172.20.10.5 2001:d08:1410:2f6f:ba27:ebff:feef:916b)
 
 ssh gepukbayu@ipaddress
- >connect to host
+// connect to host
 
 sudo apt update
 sudo apt upgrade
- >update to latest
+// update to latest
 
 sudo apt install rpi-connect
 rpi-connect sigin
