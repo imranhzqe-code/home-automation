@@ -13,7 +13,7 @@ sudo apt install rpi-connect -y
 
 sudo reboot
 
-rpo-connect on
+rpi-connect on
 
 rpi-connect signin
 //click the copy link given
