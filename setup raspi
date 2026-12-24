@@ -5,8 +5,46 @@ ssh gepukbayu@ipaddress
 // connect to host
 
 sudo apt update
-sudo apt upgrade
+sudo apt upgrade -y
 // update to latest
 
-sudo apt install rpi-connect
-rpi-connect sigin
+sudo apt install rpi-connect -y
+//install Raspberry Pi Connect
+
+sudo reboot
+
+rpo-connect on
+
+rpi-connect signin
+//click the copy link given
+
+sudo apt install mosquitto mosquitto-clients -y
+//run mqtt broker & allow pub and sub
+
+sudo systemctl enable mosquitto
+//enable autostart mqtt
+
+sudo systemctl start mosquitto
+
+sudo systemctl status mosquitto 
+//check whether its running or not
+
+sudo nano /etc/mosquitto/conf.d/home-automation.conf
+//open setting for insert access reading port
+
+allow_anonymous true
+
+listener 1883
+protocol mqtt
+
+listener 9001
+protocol websockets
+//paste all in the setting space, then press ctrl+o, enter, ctrl+x
+
+allow_anonymous true //allows clients without usernames/passwords
+listener 1883 //opens normal MQTT port
+protocol mqtt //enables normal MQTT communication
+listener 9001 //opens WebSocket port
+protocol websockets //enables MQTT over WebSockets
+
+sudo systemctl restart mosquitto
