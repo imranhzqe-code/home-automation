@@ -18,6 +18,9 @@ rpi-connect on
 rpi-connect signin
 //click the copy link given
 
+hostname -I
+//to check IP address while inside terminal
+
 sudo apt install mosquitto mosquitto-clients -y
 //run mqtt broker & allow pub and sub
 
